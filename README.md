@@ -46,3 +46,5 @@ curl -X PUT "https://你的域名/自定义或随机短码" \
   -H "X-Auth-Key: 你的AUTH_KEY密码" \
   -H "X-File-Name: $(echo -n '测试文件.txt' | jq -sRr @uri)" \
   --data-binary "@/path/to/your/file.txt"
+## ✨ 效果演示
+<img width="816" height="858" alt="图片" src="https://github.com/user-attachments/assets/2cb4b10a-34ed-4038-ae95-01fc0729c761" />
